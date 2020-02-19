@@ -8,7 +8,18 @@ This is an endpoint to create new app.
 
 #### Parameters
 
-- token : Please put your API token.
-- name : Name of the app.
-- appid : Application ID on kpt.
-- desc : Description of the app.
+- **token** (required) : Please put your API token.
+- **name** (required) : Name of the app.
+- **appid** (required) : Application ID on kpt.
+- **desc** : Description of the app.
+
+### `POST` /api/v1/apps/:appid/versions
+
+This is an endpoint to create new version to an app.
+
+#### Parameters
+
+- **token** (required) : Please put your API token.
+- **name** (required) : Name of the version.
+- **path** (required) : Path of `define.json`.
+- **desc** : Description of the version.
