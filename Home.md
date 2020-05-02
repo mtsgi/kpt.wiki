@@ -1,1 +1,1 @@
-Welcome to the kpt wiki!
+- [API Documentation](https://github.com/mtsgi/kpt/wiki/API-Documentation)
