@@ -23,3 +23,11 @@ This is an endpoint to create new version to an app.
 - **name** (required) : Name of the version.
 - **path** (required) : Path of `define.json`.
 - **desc** : Description of the version.
+
+### `GET` /api/v1/apps/
+
+### `GET` /api/v1/apps/:appid
+
+### `GET` /api/v1/users/
+
+### `GET` /api/v1/users/:name
